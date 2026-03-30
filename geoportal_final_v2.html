@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="https://www.canar.gob.ec/images/LogoGadic50.png">
+<title>Geoportal PUGS - Cantón Cañar</title>
+
+<style>
+:root {
+  --blue-1: #001855;
+  --blue-2: #002b7f;
+  --blue-3: #003f9e;
+  --blue-4: #1e5bb8;
+  --blue-5: #3c78d8;
+  --blue-6: #5c9ded;
+
+  --text: #e6f0ff;
+  --muted: #a9c3ff;
+  --radius: 16px;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: var(--blue-1);
+  color: var(--text);
+}
+
+.nav {
+  background: var(--blue-2);
+  border-bottom: 2px solid var(--blue-5);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.brand img {
+  width: 70px;
+}
+
+.section {
+  padding: 40px 20px;
+}
+
+.panel {
+  background: var(--blue-2);
+  border-radius: var(--radius);
+  padding: 25px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+/* PDFs GRANDES */
+.doc {
+  background: var(--blue-3);
+  padding: 20px;
+  border-left: 5px solid var(--blue-6);
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.doc h3 {
+  color: var(--blue-6);
+  margin-bottom: 10px;
+}
+
+iframe.pdf {
+  width: 100%;
+  height: 450px;
+  border: none;
+  border-radius: 10px;
+}
+
+/* VISOR */
+.viewer-panel {
+  max-width: 95%;
+}
+
+iframe.viewer {
+  width: 100%;
+  height: 85vh;
+  border: none;
+  border-radius: 12px;
+  margin-top: 15px;
+  border: 2px solid #3c78d8;
+}
+
+/* BOTONES */
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: var(--blue-5);
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+</style>
+</head>
+
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="brand">
+      <img src="https://www.canar.gob.ec/images/LogoGadic50.png">
+      <div>
+        <h2>Geoportal PUGS - Cantón Cañar</h2>
+        <small>Plan de Uso y Gestión del Suelo</small>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="panel">
+
+    <h2 style="color:#5c9ded;">Documentación oficial</h2>
+
+    <div class="doc">
+      <h3>Ordenanza de Actualización</h3>
+      <iframe class="pdf" src="https://drive.google.com/file/d/1bc014Gu-MFl2VAgRYQEsfYDtCLJ71gqx/preview"></iframe>
+      <a href="https://drive.google.com/uc?export=download&id=1bc014Gu-MFl2VAgRYQEsfYDtCLJ71gqx" target="_blank" class="btn">Descargar</a>
+    </div>
+
+    <div class="doc">
+      <h3>PDOT</h3>
+      <iframe class="pdf" src="https://drive.google.com/file/d/1VlfwuBR1S3HxloyyReRwHJQ3-Jf-2ZmU/preview"></iframe>
+      <a href="https://drive.google.com/uc?export=download&id=1VlfwuBR1S3HxloyyReRwHJQ3-Jf-2ZmU" target="_blank" class="btn">Descargar</a>
+    </div>
+
+    <div class="doc">
+      <h3>PUGS</h3>
+      <iframe class="pdf" src="https://drive.google.com/file/d/1m9dXU5xtcRl8Nw2tsj2Cm26vva8vHPcN/preview"></iframe>
+      <a href="https://drive.google.com/uc?export=download&id=1m9dXU5xtcRl8Nw2tsj2Cm26vva8vHPcN" target="_blank" class="btn">Descargar</a>
+    </div>
+
+    <div class="doc">
+      <h3>Reforma</h3>
+      <iframe class="pdf" src="https://drive.google.com/file/d/1tPTQbnepVt001CYTBgtgOmAWS915cJOE/preview"></iframe>
+      <a href="https://drive.google.com/uc?export=download&id=1tPTQbnepVt001CYTBgtgOmAWS915cJOE" target="_blank" class="btn">Descargar</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="panel viewer-panel">
+
+    <h2 style="color:#5c9ded;">Visor Geoespacial</h2>
+
+    <a href="https://qgiscloud.com/Alejo23/Geoportalqgis2/?l=viasgeo26%2Cpitaguageo26%2Cciudadgeo26%2Ccabecerasgeo26%2Cruralgeo26%2CSuscFRM%2CSatellite&bl=mapnik&t=Geoportalqgis2&e=-8877506%2C-322724%2C-8714946%2C-245466"
+       target="_blank"
+       class="btn">
+       🔗 Abrir en nueva pestaña
+    </a>
+
+    <iframe class="viewer"
+      src="https://qgiscloud.com/Alejo23/Geoportalqgis2/?l=viasgeo26%2Cpitaguageo26%2Cciudadgeo26%2Ccabecerasgeo26%2Cruralgeo26%2CSuscFRM%2CSatellite&bl=mapnik&t=Geoportalqgis2&e=-8877506%2C-322724%2C-8714946%2C-245466">
+    </iframe>
+
+  </div>
+</section>
+
+</body>
+</html>
